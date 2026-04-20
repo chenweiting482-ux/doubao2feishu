@@ -91,6 +91,9 @@ python doubao2feishu.py
 3. 终端弹出交互提示：
 <img width="1888" height="968" alt="image" src="https://github.com/user-attachments/assets/8f635e26-aca1-4b33-85b3-ca285ca79cd7" />
 
+
+
+
   ═══════════════════════════════════════════
   📄 收到来自Chrome插件的文档
   📝 AI Integration in Solar Smart Grids
