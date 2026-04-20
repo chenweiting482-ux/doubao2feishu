@@ -1,0 +1,95 @@
+/* doubao2feishu — 注入到豆包Canvas页面的样式 */
+
+.d2f-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 18px;
+  margin-left: 8px;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: #fff;
+  background: #2b7af5;
+  border: none;
+  border-radius: 20px;
+  cursor: pointer;
+  transition: background 0.15s, transform 0.1s, box-shadow 0.15s;
+  white-space: nowrap;
+  line-height: 1.4;
+  vertical-align: middle;
+  box-shadow: 0 2px 8px rgba(43,122,245,0.35);
+  letter-spacing: 0.02em;
+}
+
+.d2f-btn:hover:not(:disabled) {
+  background: #1a6ae0;
+  box-shadow: 0 4px 14px rgba(43,122,245,0.45);
+  transform: translateY(-1px);
+}
+
+.d2f-btn:active:not(:disabled) {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(43,122,245,0.3);
+}
+
+.d2f-btn:disabled {
+  opacity: 0.6;
+  cursor: wait;
+}
+
+.d2f-btn a {
+  color: #fff !important;
+  text-decoration: underline !important;
+}
+
+.d2f-icon {
+  display: inline-flex;
+  align-items: center;
+  line-height: 1;
+}
+
+/* Spinner */
+.d2f-spin {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border: 2px solid rgba(255,255,255,0.3);
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: d2f-spin 0.5s linear infinite;
+}
+
+@keyframes d2f-spin {
+  to { transform: rotate(360deg); }
+}
+
+/* Toast */
+.d2f-toast {
+  position: fixed;
+  top: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 500;
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", sans-serif;
+  color: #fff;
+  z-index: 2147483647;
+  transition: top 0.3s ease;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  pointer-events: none;
+}
+
+.d2f-toast--show {
+  top: 24px;
+}
+
+.d2f-toast--success {
+  background: #00b42a;
+}
+
+.d2f-toast--error {
+  background: #f53f3f;
+}

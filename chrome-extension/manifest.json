@@ -1,0 +1,22 @@
+{
+  "manifest_version": 3,
+  "name": "doubao2feishu — 豆包Canvas同步飞书",
+  "version": "1.0.0",
+  "description": "一键将豆包Canvas文档同步到飞书云文档，格式完整保留",
+  "permissions": ["activeTab"],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.doubao.com/doc/*",
+        "https://www.doubao.com/chat/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "icons": {
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}
